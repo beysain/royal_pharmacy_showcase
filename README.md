@@ -1,51 +1,54 @@
 # Royal Pharmacy & Hospital Management System
 
-An offline-capable pharmacy and hospital management application built with React, Electron, and SQLite.
+An offline-first pharmacy and hospital management application built with Electron, React, TypeScript, and encrypted SQLite databases.
 
 ## Overview
 
-Royal Pharmacy is an ongoing software project focused on pharmacy and hospital management workflows.
+Royal Pharmacy is an independently owned, ongoing software project designed to support pharmacy and hospital management operations.
 
-The application is designed to support offline operations, allowing users to continue working without an active internet connection. Local data is stored in SQLite and synchronized automatically when connectivity becomes available.
+The application currently operates offline. Each installation maintains its own local encrypted SQLite database, allowing the Pharmacy and Laboratory workstations to operate independently without requiring an internet connection or a shared local network.
 
-## Key Features
+## Current Architecture
 
-- Pharmacy management workflows
-- Hospital management functionality
-- Offline-capable desktop application
-- Local SQLite database
-- Automatic synchronization when internet connectivity returns
+- **Desktop framework:** Electron
+- **Frontend:** React
+- **Language:** TypeScript
+- **Local database:** Encrypted SQLite
+- **Operating model:** Independent offline installations
 
-## Technology Stack
+Each workstation stores and manages its own operational data locally.
 
-| Technology | Purpose |
-|---|---|
-| React | Application interface |
-| Electron | Desktop application framework |
-| SQLite | Local database |
-| [Add verified backend technology] | [Purpose] |
+## Data Architecture & Sync Readiness
 
-## Architecture Highlights
+The data model includes several foundations intended to support future synchronization:
 
-### Offline Operation
+- Unique record identifiers independent of local auto-increment counters.
+- Record creation and update timestamps.
+- Soft deletion rather than permanent record deletion.
+- Hospital identifiers in Laboratory tables.
 
-The application uses a local SQLite database to support operations without requiring continuous internet connectivity.
+These foundations are intended to support future data synchronization between independent installations.
 
-### Automatic Synchronization
+## Planned Development
 
-The application automatically synchronizes data when internet connectivity returns.
+A future development phase is planned to introduce a central online database connecting Pharmacy and Laboratory data.
+
+The intended system will:
+
+- Allow each workstation to synchronize its local data with a central database.
+- Provide combined hospital-level revenue and expense reporting.
+- Support consolidated profit reporting.
+- Reduce dependence on manually prepared daily reports.
+
+**Important:** Online synchronization has not yet been implemented. The backend technology, central database, hosting, authentication, and synchronization rules remain undecided.
 
 ## Project Information
 
-- **Project ownership:** Independently owned
-- **Development status:** Ongoing
-- **Application type:** Desktop management software
-- **Source code:** Private repository
-
-## Screenshots & Demonstrations
-
-Screenshots and demonstrations will be added as the public showcase is prepared.
+- **Ownership:** Independently owned
+- **Status:** Ongoing development
+- **Application type:** Offline-first desktop management software
+- **Source code:** Maintained privately
 
 ## About the Developer
 
-Developed by Bilal Shah, a Full-Stack Developer working with React, Next.js, Node.js, TypeScript, databases, and business application development.
+Developed by Bilal Shah, a Full-Stack Developer working on business applications, SaaS platforms, database-driven systems, and AI integrations.
