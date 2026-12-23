@@ -24,13 +24,10 @@ Each workstation stores and manages its own operational data locally.
 ![Royal Pharmacy Dashboard](dashboard.png)
 
 ### Medicine & Inventory Management
-![Products](products)
-
-### Sales & Billing
-![Sales and Billing](salescreen.png)
+![Products](products.png)
 
 ### Settings
-![Settings](settings)
+![Settings](settings.png)
 
 ## Implemented Modules & Features
 
