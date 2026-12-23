@@ -36,6 +36,11 @@ Each workstation stores and manages its own operational data locally.
 - User roles and permissions.
 - Anti-theft functionality and controls.
 
+### Sales Controls & Approval Safeguards
+- Salespersons can request stock edits but cannot directly modify stock records.
+- Discounts are restricted by limits configured by the administrator.
+- Medicine returns exceeding the permitted purchase-price limit require administrator approval.  
+
 ### Application Architecture
 - Offline-first desktop application.
 - Encrypted local SQLite database.
