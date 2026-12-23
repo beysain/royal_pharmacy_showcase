@@ -18,6 +18,31 @@ The application currently operates offline. Each installation maintains its own 
 
 Each workstation stores and manages its own operational data locally.
 
+## Implemented Modules & Features
+
+### Pharmacy Management
+- Medicine and inventory management.
+- Purchasing and supplier management.
+- Sales and billing.
+- Stock management.
+- Pharmacy expense tracking.
+
+### Hospital Financial Management
+- Hospital expense management.
+- Income and expense reporting.
+- Financial dashboards and analytics.
+
+### Administration & Security
+- User roles and permissions.
+- Anti-theft functionality and controls.
+
+### Application Architecture
+- Offline-first desktop application.
+- Encrypted local SQLite database.
+- Independent workstation operation.
+
+> The modules listed above represent implemented application functionality. Centralized online synchronization remains part of the planned development roadmap.
+
 ## Data Architecture & Sync Readiness
 
 The data model includes several foundations intended to support future synchronization:
