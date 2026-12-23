@@ -18,6 +18,20 @@ The application currently operates offline. Each installation maintains its own 
 
 Each workstation stores and manages its own operational data locally.
 
+## Application Screenshots
+
+### Dashboard
+![Royal Pharmacy Dashboard](screenshots/dashboard.png)
+
+### Medicine & Inventory Management
+![Products](screenshots/products)
+
+### Sales & Billing
+![Sales and Billing](screenshots/salescreen.png)
+
+### Settings
+![Settings](screenshots/settings)
+
 ## Implemented Modules & Features
 
 ### Pharmacy Management
